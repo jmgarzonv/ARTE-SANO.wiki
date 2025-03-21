@@ -12,4 +12,6 @@ Bienvenido al wiki del proyecto ARTE-SANO. Aquí encontrara toda la documentaci�
 - [Guía de estilo de programación](./Guia-Estilo)  
 - [Reglas de programación](./Reglas-Programacion)  
 - [Funcionalidades interesantes](./Funcionalidades)  
+- [Pantallazos](./Pantallazos)  
+
 

@@ -5,7 +5,7 @@ Bienvenido al wiki del proyecto ARTE-SANO. Aquí encontrara toda la documentaci�
 ## Integrantes del equipo
 - Juan Esteban Barrios Tovar.
 - Juan Manuel Garzón Vargas.
-- Simón Gaviria Cardona 
+- Simón Gaviria Cardona. 
 
 ### Secciones del Wiki
 - [Entregable](./Entregable)  
